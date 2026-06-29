@@ -1,0 +1,21 @@
+pipeline {
+>   agent any 
+>   stages {
+>      stage('build') {
+>         steps {
+>            echo 'building main branch'
+>         }
+>      }
+>      stage('test') {
+>         steps {
+>            echo 'testing main branch'
+>         }
+>      }
+>      stage('deploy') {
+>         steps {
+>            echo 'deploying main branch to production'
+>         }
+>      }
+>   }
+> }
+> EOF 
